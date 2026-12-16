@@ -1,5 +1,23 @@
 # Changelog
 
+## 0.2.0 — 2026-12-16
+
+"100x / no artificial caps" edition. Best of each source, mixed, non-conflicting:
+
+- Removed hard caps: lean word budgets, focus 5-step cap, memory recall quota,
+  80-word state summary, diff budget as a prohibition. Replaced with adaptive
+  scaling — soft defaults only, content freely exceeds them.
+- Router: depth modes quick / standard / deep / max ("mode max", "gas penuh",
+  "100x"), auto-selected from complexity x stakes, user-forceable.
+- muse-engineering (ECC side strengthened): primary-source research, parallel
+  orchestration with subagents, adversarial reviewer track, before/after eval
+  loop, continuous learning into memory.
+- muse-memory (claude-mem side strengthened): capture observations during work,
+  compact index at session start, layered recall without quotas.
+- Guardrails kept and documented: no secrets/third-party personal data stored,
+  risk warnings in full, verified-before-done, law and user instructions.
+  Skill-level caps removed; platform/safety limits are not bypassed.
+
 ## 0.1.0 — 2026-12-16
 
 First release. Six skills distilled for Muse from ECC, andrej-karpathy-skills,

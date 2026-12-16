@@ -54,3 +54,15 @@ Unverified: load behaviour under concurrent refresh; risk is low, no shared stat
 ```
 
 No "done!" without a check that ran. Unverified is stated, not hidden.
+
+## max mode (depth without caps)
+
+User: "Mode max: audit our checkout flow and fix what's broken."
+
+Without depth modes: a quick read, a short list, stops at "looks fine".
+With max: research track reads the flow and payment docs, implementation
+track reproduces each suspected bug with a failing test, reviewer track
+attacks the fixes; results merged, before/after measured, iterated until
+the acceptance checks pass. Output stays lean and action-shaped — phases,
+numbered steps, state line — at whatever length the evidence needs.
+"100x" is the ambition label, not a measured claim.

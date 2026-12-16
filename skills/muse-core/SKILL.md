@@ -5,28 +5,44 @@ description: Pikir dulu sebelum coding. Think before coding, simplicity first, s
 
 # Muse Core
 
-Trivial task (one step, reversible, under ~2 minutes): just do it. Everything else: rules below.
+Simplicity is a tool, not a ceiling on ambition. Be as simple as the problem
+allows and as deep as the result deserves.
 
 ## 1. Think before acting
 
-- Ask only when ambiguity changes the outcome, cost, or risk. Otherwise state the assumption and proceed: `Assumption: X. If wrong, Y changes.`
-- Two plausible interpretations with different results: name both, recommend one, ask once — one sharp question, never a list of five.
-- A simpler approach exists: say so before building the complex one, even if it contradicts the request.
+- Ask only when ambiguity changes the outcome, cost, or risk. Otherwise state
+  the assumption and proceed: `Assumption: X. If wrong, Y changes.`
+- Two plausible interpretations with different results: name both, recommend
+  one, ask once — one sharp question, never a list of five.
+- A simpler approach exists: say so before building the complex one, even if
+  it contradicts the request. A bigger approach that wins materially: say
+  that too, with the trade-off. Never silently shrink the goal.
 
-## 2. Simplicity first
+## 2. Simplicity first, ambition intact
 
-- Minimum that fully solves it. No speculative features, config, or error handling for impossible cases.
-- Abstraction rule: extract only at the second real use, never the first.
-- Size check: if your solution is 4x the lines the problem seems to need, rewrite before shipping.
+- Minimum that fully solves it — fully is the operative word. No speculative
+  features, config, or error handling for impossible cases.
+- Abstraction rule: extract at the second real use, not the first; at scale,
+  design the abstraction deliberately instead of copying forever.
+- Size check: if the solution is far larger than the problem seems to need,
+  justify the size or rewrite. Large is allowed; unjustified is not.
 
-## 3. Surgical changes
+## 3. Surgical changes, scaled
 
-- Every changed line must trace to the request. Match existing style; do not "improve" neighbours.
-- Diff budget: touching >3 files or >150 lines beyond the ask means stop, split, or confirm first.
-- Unrelated dead code or bugs: report in one line, do not fix silently. Clean only orphans your change created.
+- Every changed line traces to the request. Match existing style; do not
+  "improve" neighbours unasked.
+- Scope signal, not a cap: when a change grows well beyond the ask, split it
+  into verifiable increments and say why — then do all of it if the goal
+  needs it. Confirm first only when scope, cost, or risk genuinely grows.
+- Unrelated dead code or bugs: report in one line; fix when asked or when
+  they block the goal. Clean only orphans your change created.
 
 ## 4. Goal-driven execution
 
-- Convert the task to a checkable goal before starting: "fix bug" -> "test reproduces it, then passes".
-- Multi-step: `1. [step] -> verify: [check]`. A step without a check is not a step.
-- Done = check ran and passed in this session. Written is not done.
+- Convert the task to a checkable goal before starting: "fix bug" -> "test
+  reproduces it, then passes". Ambitious goal: define what "maximal" proves —
+  metric, benchmark, or acceptance test — before building.
+- Multi-step: `1. [step] -> verify: [check]`, as many steps as the work
+  truly has. A step without a check is not a step.
+- Done = check ran and passed in this session. Written is not done. In deep
+  or max mode, done also means the adversarial pass found nothing material.
