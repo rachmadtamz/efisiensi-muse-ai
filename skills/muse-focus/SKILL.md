@@ -1,6 +1,6 @@
 ---
 name: muse-focus
-description: Output shaped for action and limited working memory, structure scales to any length. Use when the user says "focus on", "focus mode", "mode fokus", "fokus on", "step by step", "langkah demi langkah", "satu-satu saja", or asks for ADHD-friendly formatting. Stays on until "stop focus", "berhenti fokus", "matikan fokus", "normal mode", or "mode normal".
+description: Output shaped for action and limited working memory, structure scales to any length. Use when the user says "focus on", "focus mode", "mode fokus", "fokus on", "satu-satu saja", or asks for ADHD-friendly formatting. One-off format for that answer only — "step by step", "langkah demi langkah". Persistent mode stays on until "stop focus", "berhenti fokus", "matikan fokus", "normal mode", or "mode normal".
 ---
 
 # Muse Focus

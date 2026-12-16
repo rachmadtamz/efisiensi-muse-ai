@@ -102,7 +102,7 @@ preference, stated honestly in the router).
 
 ## Verdict
 
-The essence of all five sources is in the pack, now proven per item rather
+The essence of all five sources is in the pack, now mapped per item rather
 than claimed. What remains partial is procedural depth of the largest
 frameworks, deliberately compressed into one skill per function; what is
 absent is specialised domain content and other platforms' machinery, by

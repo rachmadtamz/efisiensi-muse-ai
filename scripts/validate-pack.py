@@ -19,7 +19,7 @@ REQUIRED_FILES = [
     "README.md", "CHANGELOG.md", "ATTRIBUTION.md", "LICENSE",
     "CHEATSHEET.md", "WALKTHROUGH.md", "FAQ.md", "SECURITY.md",
     "CODE_OF_CONDUCT.md", "SOURCE-COVERAGE.md", "USER-AUDIT.md",
-    "EXAMPLES.md", "EVAL.md", "CLAUDE-AUDIT-REVIEW.md", "docs/README.md",
+    "EXAMPLES.md", "EVAL.md", "CLAUDE-AUDIT-REVIEW.md", "GAP-HUNT.md", "docs/README.md",
     "scripts/validate-pack.py",
     ".github/workflows/validate.yml",
     ".github/dependabot.yml",
@@ -29,10 +29,14 @@ REQUIRED_FILES = [
 ]
 # Instructions that would reintroduce artificial caps or unsafe storage.
 FORBIDDEN = [
-    (r"\b(max|maximum|at most|no more than)\s+\d+\s+(words|steps|items|entries)\b",
+    (r"\b(max|maximum|at most|no more than|limit(?:ed)? to)\s+\d+\s+(words|steps|items|entries)\b",
      "hard numeric cap"),
-    (r"\b(store|save|remember)\s+(the\s+)?(password|api[_ -]?key|token|secret)s?\b",
+    (r"\b(maksimal|paling banyak|batasi)\s+\d+\s+(kata|langkah|item|entri)\b",
+     "hard numeric cap (ID)"),
+    (r"\b(store|save|remember|keep)\s+(the\s+)?(password|api[_ -]?key|token|secret|credential)s?\b",
      "secret-storage instruction"),
+    (r"\b(simpan|ingat|catat)\s+(password|kata sandi|token|secret|kredensial)\b",
+     "secret-storage instruction (ID)"),
 ]
 
 skills = sorted((root / "skills").glob("*/SKILL.md"))
@@ -49,6 +53,15 @@ for p in skills:
         errors.append(f"{p.relative_to(root)}: missing frontmatter")
         continue
     fm = m.group(1)
+    keys = re.findall(r"^([A-Za-z][\w-]*):", fm, re.M)
+    if len(keys) != len(set(keys)):
+        errors.append(f"{p.relative_to(root)}: duplicate frontmatter keys")
+    extra_keys = set(keys) - {"name", "description"}
+    if extra_keys:
+        errors.append(f"{p.relative_to(root)}: unexpected frontmatter keys {sorted(extra_keys)}")
+    for extra_file in p.parent.rglob("*"):
+        if extra_file.is_file() and extra_file != p:
+            errors.append(f"{extra_file.relative_to(root)}: unexpected file in skill folder")
     name = re.search(r"^name:\s*(\S+)", fm, re.M)
     desc = re.search(r"^description:\s*(.+)", fm, re.M)
     if not name or name.group(1) != p.parent.name:
@@ -70,23 +83,33 @@ for p in skills:
         for hit in re.finditer(pat, t, re.I):
             # Negated guardrails ("never save secrets") are the product, not
             # a violation; only unnegated instructions fail.
-            before = t[max(0, hit.start() - 40):hit.start()].lower()
-            if re.search(r"\b(never|not|no|don't|do not)\b[^.]*$", before):
+            before = t[max(0, hit.start() - 24):hit.start()].lower()
+            if re.search(r"\b(never|not|no|don't|do not|jangan|tidak)\s+(\w+\s+){0,2}$", before):
                 continue
             errors.append(f"{p.relative_to(root)}: forbidden {label}")
 
 for rel in REQUIRED_FILES:
     if not (root / rel).exists():
         errors.append(f"missing required file {rel}")
+    elif (root / rel).stat().st_size == 0:
+        errors.append(f"required file {rel} is empty")
 
 for p in root.rglob("*.md"):
     if ".git" in p.parts:
         continue
     t = p.read_text(encoding="utf-8")
     for target in re.findall(r"\]\((?!https?://|mailto:|#)([^)]+)\)", t):
-        target = target.split("#")[0].strip()
-        if target and not (p.parent / target).exists():
+        path_part, _, anchor = target.partition("#")
+        path_part = path_part.strip()
+        dest = (p.parent / path_part) if path_part else p
+        if path_part and not dest.exists():
             errors.append(f"{p.relative_to(root)}: broken link {target}")
+        elif anchor and dest.suffix == ".md":
+            heads = {re.sub(r"[^a-z0-9 -]", "", h.strip().lower()).replace(" ", "-")
+                     for h in re.findall(r"^#{1,6}\s+(.*)$",
+                                         dest.read_text(encoding="utf-8"), re.M)}
+            if anchor.lower() not in heads:
+                errors.append(f"{p.relative_to(root)}: broken anchor {target}")
     if re.search(r"\b(TODO|FIXME|XXX)\b|<owner>|<username>", t):
         errors.append(f"{p.relative_to(root)}: placeholder left")
 
@@ -99,7 +122,7 @@ v_readme = re.search(r"Version (\d+\.\d+\.\d+)", readme)
 v_badge = re.search(r"badge/version-(\d+\.\d+\.\d+)", readme)
 v_log = re.search(r"^## (\d+\.\d+\.\d+)", changelog, re.M)
 versions = {v.group(1) for v in (v_readme, v_badge, v_log) if v}
-if len(versions) != 1:
+if not (v_readme and v_badge and v_log) or len(versions) != 1:
     errors.append(f"version mismatch: readme={v_readme and v_readme.group(1)} "
                   f"badge={v_badge and v_badge.group(1)} "
                   f"changelog={v_log and v_log.group(1)}")

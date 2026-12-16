@@ -1,6 +1,6 @@
 ---
 name: muse-engineering
-description: Engineering workflow for building, fixing, reviewing, and shipping software at any scale. Use for features, bug fixes, refactors, audits, research, and releases. Triggers include "build", "fix", "review", "ship", "bangun", "perbaiki", "audit", "rilis", "debug", "cek error", "riset dulu".
+description: Engineering workflow fallback when the coding-* pack is absent; non-coding research and audit stay here. If coding-* is installed it owns coding work, this skill does not compete. Use for features, bug fixes, refactors, audits, research, and releases. Triggers include "build", "fix", "review", "ship", "bangun", "perbaiki", "audit", "rilis", "debug", "cek error", "riset dulu".
 ---
 
 # Muse Engineering

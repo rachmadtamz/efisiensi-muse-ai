@@ -1,3 +1,16 @@
+# Changelog
+
+## 0.3.2 — 2026-12-16
+- Gap hunt with installed skills (security-audit, security-review,
+  requesting-code-review, verification-before-completion,
+  systematic-debugging, ponytail, karpathy-guidelines, humanizer);
+  see GAP-HUNT.md. Fixed: discovery-layer precedence vs coding-*
+  written into descriptions, one-off phrases no longer switch
+  persistent modes on, validator Indonesian guardrails + negation
+  bypass + extra keys/files/anchors/badge, closing order, memory
+  never-save user-sensitive data + trusted-provenance promotion +
+  verified forget, depth-mode sync with coding pack.
+
 ## 0.3.1 — 2026-12-16
 - External audit (Claude) reviewed claim by claim; see
   CLAUDE-AUDIT-REVIEW.md. Accepted: muse-engineering yields coding work
@@ -5,8 +18,6 @@
   "langsung ke inti" moved from muse-core to muse-lean as a one-off,
   validator parses frontmatter as YAML, platform statement with Muse
   Code path labelled unverified.
-# Changelog
-
 ## 0.3.0 — 2026-12-16
 
 "Standar mentok" edition: source coverage proven per item, user side

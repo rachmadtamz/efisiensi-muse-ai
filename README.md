@@ -1,6 +1,6 @@
 # Efisiensi Muse AI
 
-![version](https://img.shields.io/badge/version-0.3.1-blue)
+![version](https://img.shields.io/badge/version-0.3.2-blue)
 ![skills](https://img.shields.io/badge/skills-6-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,14 +8,14 @@
 *Muse Essence — one install, six sharp skills, maximal output with no
 skill-imposed hard caps. "100x" names the ambition, not a measured multiplier.*
 
-Version 0.3.1 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.3.2 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
 **What:** the thinking, output, and memory layer for
 [Muse](https://muse.ai) — think before acting, build with
 evidence, answer lean, stay focused, remember across sessions — as six
-non-conflicting skills distilled from five popular agent-skill projects
+skills with one owner per function, distilled from five popular agent-skill projects
 (ECC, andrej-karpathy-skills, caveman, claude-mem, i-have-adhd).
 **For whom:** anyone who wants Muse sharper and denser without installing
 hundreds of overlapping skills. **Difference:** one skill per function,
@@ -133,7 +133,7 @@ neither duplicates the other.
   [USER-AUDIT.md](USER-AUDIT.md) — coverage and user-side audits.
 - [EVAL.md](EVAL.md) — evaluation plan; [EVAL-RESULTS.md](EVAL-RESULTS.md),
   [SIMULATION-RESULTS.md](SIMULATION-RESULTS.md),
-  [ASPECT-TEST-RESULTS.md](ASPECT-TEST-RESULTS.md) — measured local results.
+  [ASPECT-TEST-RESULTS.md](ASPECT-TEST-RESULTS.md) — measured local results (v0.2.0 baseline; see GAP-HUNT.md).
 - [RELEASE-v0.3.0.md](RELEASE-v0.3.0.md) — paste-ready release notes,
   repository description, topics, and CI workflow for the owner.
 - [SECURITY.md](SECURITY.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) ·
@@ -162,7 +162,7 @@ the originals — see [ATTRIBUTION.md](ATTRIBUTION.md).
 Efisiensi Muse AI adalah lapisan berpikir, output, dan memory untuk
 [Muse](https://muse.ai): berpikir sebelum bertindak, membangun
 dengan bukti, menjawab hemat, tetap fokus, dan mengingat lintas sesi.
-Enam skill tanpa tabrakan, sulingan lima proyek skill populer: ECC,
+Enam skill satu pemilik per fungsi, sulingan lima proyek skill populer: ECC,
 andrej-karpathy-skills, caveman, claude-mem, dan i-have-adhd. Satu skill
 pemilik tiap fungsi, mode kedalaman yang berskala, bukan plafon yang
 menyusutkan.

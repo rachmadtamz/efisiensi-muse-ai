@@ -1,6 +1,6 @@
 ---
 name: muse-essence
-description: Router for the Muse Essence pack, maximal output with no artificial caps. Use at the start of any substantial task, or when the user says "essence mode", "mode essence", "pakai essence", "mode max", "gas penuh", "100x", "maksimalkan", or asks which essence skill applies. Picks exactly one skill per function and a depth mode, so nothing conflicts and nothing is capped.
+description: Router for the Muse Essence pack, maximal output with no artificial caps. Use at the start of any substantial task, or when the user says "essence mode", "mode essence", "pakai essence", "mode max", "gas penuh", "100x", "1000x", "maksimalkan", "mode cepat", "mode standar", "mode mendalam", "stop max", "essence off", "matikan essence", or asks which essence skill applies. On coding tasks the coding router owns depth and lifecycle; this pack owns output style and memory.
 ---
 
 # Muse Essence — Router
@@ -41,7 +41,7 @@ decides structure. They never cancel each other.
 
 - Always: `muse-core` + `muse-memory` (check memory before, save outcomes after).
 - Code/build: `coding-*` pack if installed, else add `muse-engineering`.
-  Output: `muse-lean` + `muse-focus`.
+  Output: `muse-lean` + `muse-focus` when those modes are on or asked for; they are opt-in switches, not always-on.
 - Trivial task: skip the stack, just answer.
 
 ## Priority when rules collide
@@ -80,9 +80,10 @@ Never guarantee an outcome that cannot be guaranteed.
   "essence off"/"matikan essence" = whole pack off. Confirm each switch in
   one line first. Modes persist across turns until switched; across sessions
   they persist only if saved as a user preference in memory.
-- On big tasks end with one evidence line:
-  `Skills used: core, engineering (deep). Evidence: plan + test run.`
-  Installed is not used; used is not proven.
+- Closing order on big tasks: evidence line first
+  (`Skills used: core, engineering (deep). Evidence: plan + test run.`),
+  then the focus state line / next action always last. Installed is not
+  used; used is not proven.
 
 ## Context economy and loop safety
 

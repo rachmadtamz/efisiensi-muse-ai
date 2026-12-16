@@ -20,4 +20,4 @@ Evidence and provenance:
 - [SECURITY.md](../SECURITY.md) · [CODE_OF_CONDUCT.md](../CODE_OF_CONDUCT.md) ·
   [CONTRIBUTING.md](../CONTRIBUTING.md) · [CHANGELOG.md](../CHANGELOG.md)
 
-Validate the pack locally: `python3 scripts/validate-pack.py`
+Validate the pack locally: `python3 ../scripts/validate-pack.py`

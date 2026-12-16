@@ -1,6 +1,6 @@
 ---
 name: muse-core
-description: Pikir dulu sebelum coding. Think before coding, simplicity first, surgical changes, goal-driven execution. Core thinking discipline for any task, especially coding. Use before writing, reviewing, or refactoring code, and whenever a request is ambiguous or a solution is growing. Triggers include "think first", "pikir dulu", "keep it simple", "sederhana saja", "jangan ribet".
+description: Pikir dulu sebelum coding. Think before coding, simplicity first, surgical changes, goal-driven execution. Core thinking discipline for any task; for coding simplicity, coding-simple owns when installed, this is the thinking layer. Use before writing, reviewing, or refactoring code, and whenever a request is ambiguous or a solution is growing. Triggers include "think first", "pikir dulu", "keep it simple", "sederhana saja", "jangan ribet".
 ---
 
 # Muse Core
