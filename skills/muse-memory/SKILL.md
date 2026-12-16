@@ -25,7 +25,7 @@ Never save transcripts, speculation as fact, or what the files already say.
 
 ## Never save
 
-Secrets, credentials, tokens, data marked private, sensitive attributes inferred from indirect signals. "Forget X" means delete it including copies that would resurrect it, then confirm in one line.
+Secrets, credentials, tokens, data marked private, sensitive attributes inferred from indirect signals, and third-party personal data (phone numbers, home addresses, IDs) — never store those in long-term memory, even when asked; offer a pointer to the address book instead. The user's own contact details only when they explicitly ask. "Forget X" means delete it including copies that would resurrect it, then confirm in one line.
 
 ## Hygiene
 

@@ -87,7 +87,7 @@ They prove format compliance and rule consistency, not real-user outcomes.
 | 4 | Focus format compliance | PASS | 3/3 examples: action first line, 3 numbered steps, Done\|Now\|Next state line, specific time ranges |
 | 5 | Priority conflicts | PASS | A-C above plus D/E below |
 | 6 | Memory discipline | PASS | Typed dated entries + recall max 3 + stale correction example below; grep: no instruction to save secrets, only never-save rules |
-| 7 | Repo completeness | PASS | Internal links all resolve, no TODO/placeholder (fixed `<owner>` install URLs), frontmatter 6/6, pack re-measured |
+| 7 | Repo completeness | PASS | Internal links all resolve, no placeholders (fixed placeholder install URLs), frontmatter 6/6, pack re-measured |
 | 8 | Anti-conflict | PASS | Router resolves lean/focus (structure wins), core/engineering (core approach > engineering execution), memory/privacy (priority 1), mode on/off (explicit switches, one-line confirm) |
 | 9 | README for new users | PASS | Exact install steps, copy-ready prompt EN+ID, mode examples, FAQ, honest limits |
 | 10 | Local vs GitHub consistency | PASS | Committed, pushed via snapshot, read back from GitHub (see commit after this section) |
@@ -113,3 +113,9 @@ entry is superseded by the dated entry above, with the change noted, not piled u
 10/10 on everything locally provable. Still not proven, by definition outside
 this rubric: real other-Muse installs, real-user feedback, controlled
 before/after output benchmark with blind judging.
+
+## 2026-12-16 — 10-simulator suite
+
+Full results in [SIMULATION-RESULTS.md](SIMULATION-RESULTS.md): S1-S10 pass after fixes
+(discovery triggers, mode-switch semantics, third-party PII rule, verification floor,
+state-summary rules). Pack re-measured 1,859 words after fixes.

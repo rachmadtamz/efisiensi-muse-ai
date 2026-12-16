@@ -26,16 +26,16 @@ One function, one skill. Never stack two skills that do the same job.
 ## Priority when rules collide
 
 1. Safety and truth — never compress away a warning, negation, or risk.
-2. The user's explicit instruction now.
+2. The user's explicit instruction now — it overrides approach and style, never the floor: one-line assumption, split work over the diff budget into increments, run checks, confirm irreversible steps.
 3. `muse-core` (approach) > 4. `muse-engineering` (execution) > 5. `muse-memory` (continuity) > 6. Output style (focus structure beats lean brevity).
 
 ## Context budget
 
 - Shortlist, don't catalogue: load only skills the task needs; unused instructions still cost tokens and attention.
 - Indexes and summaries before raw dumps; fetch detail only when a decision depends on it.
-- Long session: compress state to five lines (goal, done, verified, open, next) before continuing.
+- Long session (many turns, or before handing off): compress state to five dated lines, max 80 words — goal, done, verified, open (owner + deadline when known), next — plus pointers to detail files. Newer summary supersedes older; never compress away warnings, negations, or risks. The summary orients; fetch detail before executing.
 
 ## Modes and evidence
 
-- "lean mode"/"mode hemat" on, "stop lean" off. "focus mode"/"mode fokus" on, "stop focus" off. "essence off" = whole pack off. Confirm switches in one line. A mode stays on until switched off.
+- Switches: "lean mode"/"mode hemat"/"lean on", "focus mode"/"mode fokus"/"focus on"; off individually with "stop lean"/"stop focus" (independent). "normal mode" = both output modes off. "essence off" = whole pack off. Confirm each switch in one line first; that line is exempt from action-first, action follows. A mode stays on until switched off.
 - On big tasks end with one evidence line: `Skills used: core, engineering. Evidence: plan + test run.` Installed is not used; used is not proven.

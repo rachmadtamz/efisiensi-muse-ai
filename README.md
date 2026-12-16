@@ -12,7 +12,7 @@ hundreds of overlapping skills.
 **The problem it solves.** Great skill collections exist, but installing several at once
 means duplicate instructions (three kinds of TDD, four planning rituals), wasted context
 tokens, and rules that fight each other. Efisiensi Muse AI keeps one skill per function,
-written fresh for Muse, small enough to prove it: all six skills together are 1,659 words (~2,700 tokens,
+written fresh for Muse, small enough to prove it: all six skills together are 1,859 words (~3,000 tokens,
 measured — see [EVAL-RESULTS.md](EVAL-RESULTS.md)), less than the four headline
 source skill files combined (2,702 words).
 
@@ -54,7 +54,8 @@ With the Universal Repository Installer engine instead:
 python3 ~/workspace/muse-skills/_engine/skillctl.py install https://github.com/rachmadtamz/efisiensi-muse-ai
 ```
 
-See [EXAMPLES.md](EXAMPLES.md) for before/after output.
+See [EXAMPLES.md](EXAMPLES.md) for before/after output and
+[SIMULATION-RESULTS.md](SIMULATION-RESULTS.md) for the 10-simulator test suite.
 
 ## Use
 
@@ -79,7 +80,7 @@ ECC's hundreds of specialised skills and claude-mem's background worker/database
 are not included; install the originals if you need them.
 
 **Will it definitely save output tokens?** Unproven. Pack size is measured
-(1,659 words); output savings need the before/after benchmark in
+(1,859 words); output savings need the before/after benchmark in
 [EVAL.md](EVAL.md). Local results so far: [EVAL-RESULTS.md](EVAL-RESULTS.md).
 
 **What if rules conflict?** Fixed priority: safety and truth > your instruction >

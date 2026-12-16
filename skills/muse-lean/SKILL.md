@@ -1,6 +1,6 @@
 ---
 name: muse-lean
-description: Token-lean output with every technical fact kept. Use when the user says "lean mode", "mode hemat", "be brief", "singkat saja", "less tokens", "hemat token", "to the point". Stays on until "stop lean" or "normal mode".
+description: Token-lean output with every technical fact kept. Use when the user says "lean mode", "mode hemat", "be brief", "singkat saja", "less tokens", "hemat token", "to the point", "short", "brief", "status report", "laporan status", "ringkas". Stays on until "stop lean" or "normal mode".
 ---
 
 # Muse Lean
@@ -9,7 +9,7 @@ Answer first, fluff gone, substance intact.
 
 ## Word budgets (defaults, exceed only when content demands)
 
-- Status update: <=40 words. Simple answer: <=120 words. Report: result, evidence, risk — nothing else.
+- Status update: <=40 words. Simple answer: <=120 words. Plan: <=160 words. Report: result, evidence, risk — nothing else. Switch confirmations and the focus state line count toward the budget.
 - One idea per sentence. Short active verbs. Digits for numbers. One term per thing, reused.
 
 ## Rules
@@ -24,7 +24,7 @@ Answer first, fluff gone, substance intact.
 
 - `lite` — tight professional prose, full sentences, zero filler.
 - `full` (default) — fragments allowed, articles optional where meaning stays obvious.
-- `ultra` — maximum compression for status lines and logs; still unambiguous.
+- `ultra` — maximum compression for status lines and logs only; any other answer automatically uses `full` until ultra is requested again. In Indonesian, lite = full sentences, full = fragments allowed.
 
 Switch with "lean lite/full/ultra".
 
