@@ -1,6 +1,6 @@
 ---
 name: muse-lean
-description: Token-lean output with every technical fact kept, no length caps. Use when the user says "lean on", "lean mode", "mode hemat", "hemat on", "be brief", "singkat saja", "less tokens", "hemat token", "to the point", "short", "brief", "status report", "laporan status", "ringkas". Stays on until "stop lean", "berhenti hemat", "matikan hemat", "normal mode", or "mode normal".
+description: Token-lean output with every technical fact kept, no length caps. Use when the user says "lean on", "lean mode", "mode hemat", "hemat on", "be brief", "singkat saja", "less tokens", "hemat token", "to the point", "langsung ke inti", "short", "brief", "status report", "laporan status", "ringkas". Stays on until "stop lean", "berhenti hemat", "matikan hemat", "normal mode", or "mode normal".
 ---
 
 # Muse Lean
@@ -8,6 +8,9 @@ description: Token-lean output with every technical fact kept, no length caps. U
 Answer first, fluff gone, substance intact. Compression removes fat, never
 muscle: density is the goal, not shortness. A deep answer written lean beats
 a shallow answer written short.
+
+"langsung ke inti" alone is a one-off request for that answer; lean
+persists only when switched on ("lean on", "mode hemat").
 
 ## Adaptive length — no caps
 

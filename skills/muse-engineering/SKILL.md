@@ -8,6 +8,11 @@ description: Engineering workflow for building, fixing, reviewing, and shipping 
 Research, plan, build, verify, review, learn. Depth scales with the task;
 nothing here caps how far you go.
 
+If the `coding-*` pack (Coding Muse AI) is installed, it owns the coding
+lifecycle and this skill is the fallback for coding work when that pack is
+absent — never run both on the same coding phase. Explicit user request
+for this skill, and non-coding research/audit, remain its territory.
+
 ## 1. Research before building
 
 - Read the code, docs, and constraints first. Prefer proven patterns and

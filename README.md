@@ -1,6 +1,6 @@
 # Efisiensi Muse AI
 
-![version](https://img.shields.io/badge/version-0.3.0-blue)
+![version](https://img.shields.io/badge/version-0.3.1-blue)
 ![skills](https://img.shields.io/badge/skills-6-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,7 +8,7 @@
 *Muse Essence — one install, six sharp skills, maximal output with no
 skill-imposed hard caps. "100x" names the ambition, not a measured multiplier.*
 
-Version 0.3.0 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.3.1 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
@@ -32,6 +32,11 @@ rules collide, evidence before "done".
 > Lalu verifikasi 6 skill aktif: muse-essence, muse-core,
 > muse-engineering, muse-lean, muse-focus, muse-memory.
 
+Target platform: Meta's [Muse](https://muse.ai) personal agent.
+A Muse Code install path (`muse skills install . --scope user` from a
+clone) is documented by Meta but **unverified against this repo** — treat
+it as untested, not as a supported install route.
+
 **First try:** "Mode hemat + mode fokus", then give a task. For maximum
 depth: "mode max" / "gas penuh" / "100x". ·
 [Cheat sheet](CHEATSHEET.md) · [Walkthrough](WALKTHROUGH.md) ·
@@ -42,7 +47,7 @@ depth: "mode max" / "gas penuh" / "100x". ·
 several at once means duplicate instructions (three kinds of TDD, four
 planning rituals), wasted context tokens, and rules that fight each other.
 Efisiensi Muse AI keeps one skill per function, written fresh for Muse:
-all six skills together are 3,791 words (validator count) — far smaller as instructions
+all six skills together are 3,875 words (validator count) — far smaller as instructions
 than installing the full source collections (measured — see
 [EVAL-RESULTS.md](EVAL-RESULTS.md)). Depth scales to the task: small task,
 small answer; big task, as deep as the result deserves.

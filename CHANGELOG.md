@@ -1,3 +1,10 @@
+## 0.3.1 — 2026-12-16
+- External audit (Claude) reviewed claim by claim; see
+  CLAUDE-AUDIT-REVIEW.md. Accepted: muse-engineering yields coding work
+  to the coding-* pack when installed (fallback otherwise), trigger
+  "langsung ke inti" moved from muse-core to muse-lean as a one-off,
+  validator parses frontmatter as YAML, platform statement with Muse
+  Code path labelled unverified.
 # Changelog
 
 ## 0.3.0 — 2026-12-16

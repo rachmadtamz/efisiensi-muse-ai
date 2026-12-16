@@ -19,7 +19,7 @@ REQUIRED_FILES = [
     "README.md", "CHANGELOG.md", "ATTRIBUTION.md", "LICENSE",
     "CHEATSHEET.md", "WALKTHROUGH.md", "FAQ.md", "SECURITY.md",
     "CODE_OF_CONDUCT.md", "SOURCE-COVERAGE.md", "USER-AUDIT.md",
-    "EXAMPLES.md", "EVAL.md", "docs/README.md",
+    "EXAMPLES.md", "EVAL.md", "CLAUDE-AUDIT-REVIEW.md", "docs/README.md",
     "scripts/validate-pack.py",
     ".github/workflows/validate.yml",
     ".github/dependabot.yml",
@@ -55,6 +55,17 @@ for p in skills:
         errors.append(f"{p.relative_to(root)}: name != folder")
     if not desc or len(desc.group(1)) < 40:
         errors.append(f"{p.relative_to(root)}: description too short")
+    try:
+        import yaml
+        yaml.safe_load(fm)
+    except ImportError:
+        for line in fm.splitlines():
+            m2 = re.match(r"^(name|description):\s*(.*)$", line)
+            if m2 and not m2.group(2).startswith(('"', "'")):
+                if ": " in m2.group(2) or " #" in m2.group(2) or m2.group(2).endswith(":"):
+                    errors.append(f"{p.relative_to(root)}: frontmatter plain scalar contains unquoted ': '/' #' (invalid YAML)")
+    except Exception as e:
+        errors.append(f"{p.relative_to(root)}: frontmatter is not valid YAML ({e.__class__.__name__})")
     for pat, label in FORBIDDEN:
         for hit in re.finditer(pat, t, re.I):
             # Negated guardrails ("never save secrets") are the product, not

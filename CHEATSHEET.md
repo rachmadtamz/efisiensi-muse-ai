@@ -43,7 +43,7 @@ Modes persist across turns until switched off. Confirm each switch in one line.
 | Need | Skill | Say (EN / ID) |
 |---|---|---|
 | Which skill, depth, priority | `muse-essence` | "essence mode", "pakai essence", "mode max", "gas penuh" |
-| Think first, simplicity, scope | `muse-core` | "think first", "pikir dulu", "keep it simple", "jangan ribet", "langsung ke inti" |
+| Think first, simplicity, scope | `muse-core` | "think first", "pikir dulu", "keep it simple", "jangan ribet" |
 | Build, fix, review, ship, research | `muse-engineering` | "build", "fix", "audit", "bangun", "perbaiki", "cek error", "riset dulu" |
 | Dense wording, facts kept | `muse-lean` | "lean mode", "mode hemat", "ringkas", "laporan status" |
 | Action-shaped output | `muse-focus` | "focus mode", "mode fokus", "satu-satu saja" |

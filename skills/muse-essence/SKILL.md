@@ -14,7 +14,7 @@ Big task, as deep as the result deserves.
 | Need | Skill |
 |---|---|
 | Assumptions, simplicity, scope | `muse-core` |
-| Building, fixing, reviewing, shipping | `muse-engineering` |
+| Building, fixing, reviewing, shipping | `muse-engineering` (fallback when `coding-*` pack absent; that pack owns coding) |
 | Dense wording, every fact kept | `muse-lean` |
 | Action-shaped output (next step first) | `muse-focus` |
 | Remembering across sessions | `muse-memory` |
@@ -40,7 +40,8 @@ decides structure. They never cancel each other.
 ## Default stack
 
 - Always: `muse-core` + `muse-memory` (check memory before, save outcomes after).
-- Code/build: add `muse-engineering`. Output: `muse-lean` + `muse-focus`.
+- Code/build: `coding-*` pack if installed, else add `muse-engineering`.
+  Output: `muse-lean` + `muse-focus`.
 - Trivial task: skip the stack, just answer.
 
 ## Priority when rules collide
