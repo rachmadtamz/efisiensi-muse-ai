@@ -12,7 +12,7 @@ hundreds of overlapping skills.
 **The problem it solves.** Great skill collections exist, but installing several at once
 means duplicate instructions (three kinds of TDD, four planning rituals), wasted context
 tokens, and rules that fight each other. Efisiensi Muse AI keeps one skill per function,
-written fresh for Muse, small enough to prove it: all six skills together are 1,650 words (~2,700 tokens,
+written fresh for Muse, small enough to prove it: all six skills together are 1,659 words (~2,700 tokens,
 measured — see [EVAL-RESULTS.md](EVAL-RESULTS.md)), less than the four headline
 source skill files combined (2,702 words).
 
@@ -27,24 +27,31 @@ source skill files combined (2,702 words).
 | `muse-focus` | Next action first, numbered steps, visible progress | i-have-adhd |
 | `muse-memory` | Save decisions not transcripts, recall in layers | claude-mem |
 
-## Install
+## Install in Muse
 
 Repository: https://github.com/rachmadtamz/efisiensi-muse-ai
- in Muse
 
-1. Open [Muse](https://muse.ai) and send this repository's URL with an install request:
+1. Open [Muse](https://muse.ai) and send this ready-to-copy prompt:
 
-   > Install this skill pack: https://github.com/<owner>/muse-essence
+   > Install this skill pack: https://github.com/rachmadtamz/efisiensi-muse-ai
+   > Then verify all 6 skills are active: muse-essence, muse-core,
+   > muse-engineering, muse-lean, muse-focus, muse-memory.
 
-2. Muse inspects the repo (6 skills, no scripts, no hooks) and installs each skill.
-3. Verify: ask "which muse-essence skills are installed?" — expect muse-essence,
-   muse-core, muse-engineering, muse-lean, muse-focus, muse-memory, all active.
+   Indonesian version:
+
+   > Instal paket skill ini: https://github.com/rachmadtamz/efisiensi-muse-ai
+   > Lalu verifikasi 6 skill aktif: muse-essence, muse-core,
+   > muse-engineering, muse-lean, muse-focus, muse-memory.
+
+2. Muse inspects the repo (6 skills, no scripts, no hooks, no security flags) and installs each skill.
+3. Verify: ask "which muse-essence skills are installed?" — expect all six, active.
 4. Try it: say "mode hemat + mode fokus" (or "lean mode + focus mode"), then give a task.
+   Stop with "stop lean", "stop focus", or "essence off".
 
 With the Universal Repository Installer engine instead:
 
 ```bash
-python3 ~/workspace/muse-skills/_engine/skillctl.py install https://github.com/<owner>/muse-essence
+python3 ~/workspace/muse-skills/_engine/skillctl.py install https://github.com/rachmadtamz/efisiensi-muse-ai
 ```
 
 See [EXAMPLES.md](EXAMPLES.md) for before/after output.
@@ -72,7 +79,7 @@ ECC's hundreds of specialised skills and claude-mem's background worker/database
 are not included; install the originals if you need them.
 
 **Will it definitely save output tokens?** Unproven. Pack size is measured
-(1,650 words); output savings need the before/after benchmark in
+(1,659 words); output savings need the before/after benchmark in
 [EVAL.md](EVAL.md). Local results so far: [EVAL-RESULTS.md](EVAL-RESULTS.md).
 
 **What if rules conflict?** Fixed priority: safety and truth > your instruction >

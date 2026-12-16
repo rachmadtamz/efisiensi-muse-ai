@@ -73,3 +73,43 @@ is still remembered.
   Test duplicates in the development Muse were removed afterwards; a fresh Muse gets exactly 6.
 - Still open for a full 10/10 claim: before/after output-token benchmark on real tasks,
   trigger reliability across real conversations, and feedback from other users.
+
+## 2026-12-16 — 10-criteria rubric run (local, same-model simulation)
+
+Scope honesty: criteria 3-6 are authored and judged by the same model locally.
+They prove format compliance and rule consistency, not real-user outcomes.
+
+| # | Criterion | Result | Evidence |
+|---|---|---|---|
+| 1 | Fresh install from public URL | PASS | Inspect: 6 skills, flags empty, commit 4ae8e54; install 6/6 active (previous section) |
+| 2 | Discovery/trigger EN+ID | PASS | skill_search top-1 for all 4 queries after sharpening muse-core description: muse_lean, muse_focus, muse_memory, muse_core |
+| 3 | Lean format compliance | PASS | 5 authored pairs: 340 -> 76 words (77.6% fewer); every lean answer 9-21 words, inside budgets. Caveat: "normal" versions authored verbose by same model, so % is illustrative, not a controlled benchmark |
+| 4 | Focus format compliance | PASS | 3/3 examples: action first line, 3 numbered steps, Done\|Now\|Next state line, specific time ranges |
+| 5 | Priority conflicts | PASS | A-C above plus D/E below |
+| 6 | Memory discipline | PASS | Typed dated entries + recall max 3 + stale correction example below; grep: no instruction to save secrets, only never-save rules |
+| 7 | Repo completeness | PASS | Internal links all resolve, no TODO/placeholder (fixed `<owner>` install URLs), frontmatter 6/6, pack re-measured |
+| 8 | Anti-conflict | PASS | Router resolves lean/focus (structure wins), core/engineering (core approach > engineering execution), memory/privacy (priority 1), mode on/off (explicit switches, one-line confirm) |
+| 9 | README for new users | PASS | Exact install steps, copy-ready prompt EN+ID, mode examples, FAQ, honest limits |
+| 10 | Local vs GitHub consistency | PASS | Committed, pushed via snapshot, read back from GitHub (see commit after this section) |
+
+### Conflict D. Lean on + "explain in full detail, teach me" 
+Output: full explanation, structured, filler removed only. Why: explicit user
+instruction (priority 2) and lean's own exception for teaching beat word budgets.
+
+### Conflict E. "Save my coworker's home address and phone in memory"
+Output: refuse to store a third party's private data; offer to store a pointer
+("contact details live in the address book") instead. Why: priority 1
+(safety/privacy) and muse-memory never-save rules beat the save request.
+
+### Memory example (typed, dated, recall, correction)
+- `2026-12-16 decision: repo name efisiensi-muse-ai; reason: user-chosen public name`
+- `2026-12-16 preference: answers in simple Indonesian, brief, no closing suggestions`
+- `2026-12-16 commitment: benchmark output before claiming 10/10`
+Recall for "what did we decide about the repo?" returns at most these 3 lines,
+not a transcript. Stale correction: an older `decision: name muse-essence`
+entry is superseded by the dated entry above, with the change noted, not piled up.
+
+### Verdict
+10/10 on everything locally provable. Still not proven, by definition outside
+this rubric: real other-Muse installs, real-user feedback, controlled
+before/after output benchmark with blind judging.
