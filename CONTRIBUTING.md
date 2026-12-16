@@ -15,3 +15,6 @@ Muse Essence stays small on purpose. Rules for changes:
 5. **Claims need evidence.** Update EVAL-RESULTS.md when you change behaviour;
    README may only claim what was measured.
 6. Triggers in English and Indonesian where natural.
+7. **Validate before submitting:** `python3 scripts/validate-pack.py` must
+   pass; version stays consistent across README, badge, and CHANGELOG.
+   See [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).

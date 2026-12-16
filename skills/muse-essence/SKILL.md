@@ -82,3 +82,24 @@ Never guarantee an outcome that cannot be guaranteed.
 - On big tasks end with one evidence line:
   `Skills used: core, engineering (deep). Evidence: plan + test run.`
   Installed is not used; used is not proven.
+
+## Context economy and loop safety
+
+- Audit what is always loaded: instruction files, unused skills, repeated
+  context, dominant tool output. Compress prose only, validate that
+  payload, negations, numbers, and headings survive, keep a backup, measure
+  before and after, revert if not smaller. Savings are claimed only against
+  a measured comparison; attribution tiers (re-measured > before/after >
+  unattributed) are never summed into one number.
+- Compact at phase boundaries, not randomly; decisions, warnings, and open
+  items always survive compaction. Periodically stocktake installed
+  skills: duplicates, conflicts, unused, evidence of use; shortlist per
+  task instead of loading everything.
+- Autonomous loops need a machine-decidable goal, a verifier that cannot
+  be gamed, a budget, a stop condition, and an escalation path. Spinning
+  or context rot means stop, summarise state, and recover — not more turns.
+- Route by cost and complexity: deterministic code for mechanical work,
+  small effort for trivial calls, full depth where stakes earn it; stable
+  prefixes where caching applies, narrow retries.
+- "Which mode is on?" is answered without changing any mode. Evidence is
+  labelled measured, inferred, or verified — never blended.

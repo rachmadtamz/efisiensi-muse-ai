@@ -45,3 +45,40 @@ including copies that would resurrect it, then confirm in one line.
 Supersede outdated entries instead of piling up contradictions; note what
 changed and when. When using a memory, be able to name its source; when
 unsure whether something is remembered or guessed, say so.
+
+## Quality, dedup, and recall discipline
+
+- Search before saving: check for a related entry first. A re-confirmed
+  fact updates the old entry's date and evidence instead of duplicating;
+  supersede only what changed. Record negative memory too — gotchas,
+  trade-offs, security notes (never secret values), and approaches that
+  failed with why not to repeat them. A user correction is a superseding
+  entry, not a side note.
+- Entry quality: a searchable title that stands alone, facts without
+  dangling pronouns, non-secret identifiers exact (file names, error
+  codes, versions), outcome recorded rather than activity, status marked
+  `verified` / `reported` / `inferred`, plus source and project scope.
+  Types extend to `gotcha`, `trade-off`, `security-note`. Record in the
+  user's language; keep technical terms in their original form.
+- Recall queries: start scoped to the project or task, widen only as
+  needed; filter by type, date, or file. Empty results mean loosen the
+  filter and try synonyms or original terms — empty is not proof it never
+  happened. Check the timeline after an anchor for later corrections
+  before using detail. Fetch selected details in one batch. Read cost is
+  a signal, never a quota.
+- Summary is not evidence: keep a pointer to the raw source (file, log,
+  test result, commit, artefact) and open it when the summary is not
+  enough for the decision. Never reconstruct redacted or private content.
+- "Don't record this" / "only this session" binds paraphrases and
+  derivatives too. A secret that surfaces is noted at most as a typed
+  placeholder ("credential lives in the vault"), never its value; an
+  explicit save request does not override this.
+- Checkpoints at milestones, not only session end: investigated, learned,
+  tried-and-failed with why, current theory, constraints and ruled-out
+  paths, files in play, next steps only if still outstanding. No summary
+  without progress. Time-bound entries carry a review date; an observed
+  behaviour pattern becomes a standing preference only after the user
+  confirms it, with scope and exceptions.
+- Learning promotion: a lesson that recurs and proves out is promoted
+  into a rule or skill note with its evidence; stale lessons are demoted
+  or pruned. Failures teach more than successes — record both.

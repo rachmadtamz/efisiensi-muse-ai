@@ -1,5 +1,30 @@
 # Changelog
 
+## 0.3.0 — 2026-12-16
+
+"Standar mentok" edition: source coverage proven per item, user side
+completed, validator and CI added.
+
+- SOURCE-COVERAGE.md: per-item audit of all five sources (ECC 328 skills
+  grouped by function; caveman 22; claude-mem 35 concepts; karpathy and
+  i-have-adhd item by item). Valuable gaps filled, written fresh:
+  search-first adopt/extend/build, subagent return contracts, migration
+  protocol, behaviour evals, destructive guard, trust-boundary hardening,
+  context audit with honest savings attribution, loop safety, cost
+  routing, persistent-artefact lean boundary, pre-send checks,
+  group-and-rank lists, debug-spiral break, search-before-save memory
+  with dedup, negative memory, recall query discipline, checkpoints.
+- User side: README 60-seconds opening with install prompt EN+ID,
+  quickstart table, full Bahasa Indonesia section, badges; new
+  CHEATSHEET.md, WALKTHROUGH.md, FAQ.md (EN+ID), SECURITY.md,
+  CODE_OF_CONDUCT.md, USER-AUDIT.md, docs/README.md index, issue and
+  pull-request templates, dependabot for GitHub Actions.
+- scripts/validate-pack.py (skill set, frontmatter, links, placeholders,
+  version consistency, hard-cap/secret guardrails) with deliberate-failure
+  tests; .github/workflows/validate.yml prepared (checkout@v7,
+  setup-python@v7) for the owner to paste — see RELEASE-v0.3.0.md.
+- Pack size re-measured after additions: 3,791 words (validator count) across six skills.
+  "100x" remains the ambition/mode name, not a measured multiplier.
 ## 0.2.0 — 2026-12-16
 
 "100x / no artificial caps" edition. Selected core principles of each source, mixed, designed to avoid overlap:

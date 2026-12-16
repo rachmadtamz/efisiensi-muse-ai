@@ -15,3 +15,7 @@ than copying their content. Credit and thanks to:
 Each project remains under its own license; see the linked repositories for full
 license texts. This pack is not affiliated with or endorsed by the projects above
 or by Muse.
+
+Per-item coverage of each source — what essence is in this pack, what was
+added in v0.3.0, and what was deliberately not taken — is audited in
+[SOURCE-COVERAGE.md](SOURCE-COVERAGE.md).

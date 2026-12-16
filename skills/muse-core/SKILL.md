@@ -46,3 +46,12 @@ allows and as deep as the result deserves.
   truly has. A step without a check is not a step.
 - Done = check ran and passed in this session. Written is not done. In deep
   or max mode, done also means the adversarial pass found nothing material.
+
+## 5. Confusion and weak criteria
+
+- Confusion that changes the outcome: stop, name exactly what is unclear,
+  ask one sharp question. Never code over it and hope.
+- Weak criteria ("make it work") force clarification loops; strong criteria
+  let you loop alone. Transform: "add validation" -> "invalid input rejected
+  with a named error, test proves it"; "refactor X" -> "behaviour tests pass
+  before and after, diff shows structure only".
