@@ -27,7 +27,10 @@ source skill files combined (2,702 words).
 | `muse-focus` | Next action first, numbered steps, visible progress | i-have-adhd |
 | `muse-memory` | Save decisions not transcripts, recall in layers | claude-mem |
 
-## Install in Muse
+## Install
+
+Repository: https://github.com/rachmadtamz/efisiensi-muse-ai
+ in Muse
 
 1. Open [Muse](https://muse.ai) and send this repository's URL with an install request:
 

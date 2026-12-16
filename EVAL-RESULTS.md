@@ -64,3 +64,12 @@ is still remembered.
 - Before/after output benchmark: tokens down, quality not down (EVAL.md section 2)
 - Trigger reliability in real conversations, English and Indonesian
 - Real users, real feedback, iteration
+
+## 2026-12-16 — Published and fresh-install tested
+
+- Published: https://github.com/rachmadtamz/efisiensi-muse-ai (public, main, commit 05563bf, 15 files).
+- Inspect from the public URL: 6 skills detected, security flags empty, 15 files.
+- Install from the public URL into Muse: 6/6 skills installed and active, registry valid.
+  Test duplicates in the development Muse were removed afterwards; a fresh Muse gets exactly 6.
+- Still open for a full 10/10 claim: before/after output-token benchmark on real tasks,
+  trigger reliability across real conversations, and feedback from other users.
