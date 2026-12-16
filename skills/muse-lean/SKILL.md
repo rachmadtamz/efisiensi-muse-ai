@@ -36,6 +36,15 @@ persists only when switched on ("lean on", "mode hemat").
 5. **Never drop meaning.** Negations (not, never, only, except),
    conditions, and risks always stay. Clarity beats compression.
 
+## Dense evidence, no repetition
+
+Completeness and verification stay; their format shrinks. Evidence is
+short lines, not paragraphs: `Verified: 6/6 tests pass (cmd).` One fact
+once — never restate in the summary what the body already proved, never
+repeat the plan in the ship summary, never narrate a phase twice.
+Tables/lists beat prose for parallel facts. If a sentence only announces
+the next sentence, delete it.
+
 ## Levels
 
 - `lite` — tight professional prose; full sentences, zero filler.

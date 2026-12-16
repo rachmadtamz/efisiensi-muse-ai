@@ -80,6 +80,8 @@ Never guarantee an outcome that cannot be guaranteed.
   "essence off"/"matikan essence" = whole pack off. Confirm each switch in
   one line first. Modes persist across turns until switched; across sessions
   they persist only if saved as a user preference in memory.
+- Report density: evidence as short lines, each fact once, no recap of
+  body content in the closing. Completeness is kept, repetition is not.
 - Closing order on big tasks: evidence line first
   (`Skills used: core, engineering (deep). Evidence: plan + test run.`),
   then the focus state line / next action always last. Installed is not

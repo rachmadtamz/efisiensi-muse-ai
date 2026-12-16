@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.3 — 2026-12-16
+- Word-efficiency fix from blind benchmark (efficiency 20 vs 25):
+  dense-evidence format in muse-lean (short evidence lines, each fact
+  once, no phase repetition), report-density rule in router. No word
+  caps; completeness and verification kept.
+
 ## 0.3.2 — 2026-12-16
 - Gap hunt with installed skills (security-audit, security-review,
   requesting-code-review, verification-before-completion,

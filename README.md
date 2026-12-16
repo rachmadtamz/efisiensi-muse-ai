@@ -1,6 +1,6 @@
 # Efisiensi Muse AI
 
-![version](https://img.shields.io/badge/version-0.3.2-blue)
+![version](https://img.shields.io/badge/version-0.3.3-blue)
 ![skills](https://img.shields.io/badge/skills-6-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,7 +8,7 @@
 *Muse Essence — one install, six sharp skills, maximal output with no
 skill-imposed hard caps. "100x" names the ambition, not a measured multiplier.*
 
-Version 0.3.2 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.3.3 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
