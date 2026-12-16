@@ -4,6 +4,12 @@ Honest scope: everything below was run locally in the author's Muse.
 It is **not** a fresh-install test on another Muse, not a user study, and not a
 before/after output benchmark. Those remain open in [EVAL.md](EVAL.md).
 
+> Historical note: sections dated before v0.2.0 describe the v0.1.0 pack
+> (1,650 words, hard caps, S1-S10). Current v0.2.0 results are in
+> [SIMULATION-RESULTS.md](SIMULATION-RESULTS.md) and
+> [ASPECT-TEST-RESULTS.md](ASPECT-TEST-RESULTS.md); pack size is re-measured
+> in the README.
+
 ## 1. Real install test (local)
 
 `skillctl.py install ~/workspace/muse-essence`, then `skillctl.py test` per skill:
@@ -31,7 +37,7 @@ Words by `wc -w`; tokens are a rough chars/4 estimate.
 | ECC, all 332 installed skill files | 452,992 | ~853,800 |
 
 Reading: the whole pack is smaller than the four headline source files combined,
-and orders of magnitude smaller than installing the full collections. This measures
+and far smaller as instructions than installing the full collections — with far narrower functional scope, as the README states. This measures
 **instruction size**, not output savings. Output savings are unproven until the
 before/after benchmark in EVAL.md runs.
 
@@ -110,7 +116,7 @@ not a transcript. Stale correction: an older `decision: name muse-essence`
 entry is superseded by the dated entry above, with the change noted, not piled up.
 
 ### Verdict
-10/10 on everything locally provable. Still not proven, by definition outside
+10/10 on this local rubric (same-model judged). Still not proven, by definition outside
 this rubric: real other-Muse installs, real-user feedback, controlled
 before/after output benchmark with blind judging.
 

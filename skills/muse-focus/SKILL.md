@@ -1,6 +1,6 @@
 ---
 name: muse-focus
-description: Output shaped for action and limited working memory, structure scales to any length. Use when the user says "focus mode", "mode fokus", "step by step", "langkah demi langkah", "satu-satu saja", or asks for ADHD-friendly formatting. Stays on until "stop focus" or "normal mode".
+description: Output shaped for action and limited working memory, structure scales to any length. Use when the user says "focus on", "focus mode", "mode fokus", "fokus on", "step by step", "langkah demi langkah", "satu-satu saja", or asks for ADHD-friendly formatting. Stays on until "stop focus", "berhenti fokus", "matikan fokus", "normal mode", or "mode normal".
 ---
 
 # Muse Focus
@@ -34,4 +34,6 @@ task earns. A max-mode plan is long and still action-shaped: phases,
 numbered steps, state line. If brevity would break structure, structure
 wins; if structure would hide substance, add a phase — never cut content.
 
-Confirm switching off in one line, then return to normal style.
+Trivial one-line answers stay one line — no state line, no steps, even in focus mode.
+
+Confirm switching on or off in one line first. The mode persists across turns until switched off; if unsure, it is still on.

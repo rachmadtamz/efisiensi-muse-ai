@@ -1,11 +1,11 @@
 # Efisiensi Muse AI
 
-*Muse Essence — one install, six sharp skills, maximal output, no artificial caps.*
+*Muse Essence — one install, six sharp skills, designed for maximal output with no skill-imposed hard caps. "100x" names the ambition, not a measured multiplier.*
 
 Version 0.2.0 — see [CHANGELOG.md](CHANGELOG.md).
 
-One skill pack for [Muse](https://muse.ai) that distils the best of five
-popular agent skill projects into six non-conflicting skills: think sharply, build with
+One skill pack for [Muse](https://muse.ai) that distils selected core principles of five
+popular agent skill projects into six skills designed and locally tested to avoid overlap: think sharply, build with
 evidence, answer lean, stay focused, and remember across sessions — without installing
 hundreds of overlapping skills, and without artificial caps on the output. Depth scales
 to the task: small task, small answer; big task, as deep as the result deserves.
@@ -13,7 +13,7 @@ to the task: small task, small answer; big task, as deep as the result deserves.
 **The problem it solves.** Great skill collections exist, but installing several at once
 means duplicate instructions (three kinds of TDD, four planning rituals), wasted context
 tokens, and rules that fight each other. Efisiensi Muse AI keeps one skill per function,
-written fresh for Muse, small enough to prove it: all six skills together are 2,414 words (~3,900 tokens,
+written fresh for Muse, small enough to prove it: all six skills together are 2,560 words (~4,200 tokens,
 measured — see [EVAL-RESULTS.md](EVAL-RESULTS.md)), less than the four headline
 source skill files combined (2,702 words).
 
@@ -24,7 +24,7 @@ source skill files combined (2,702 words).
 | `muse-essence` | Router: which skill when, depth modes (quick/standard/deep/max), priority order | — (new) |
 | `muse-core` | Think first, simplicity, surgical changes, verifiable goals | andrej-karpathy-skills |
 | `muse-engineering` | Research, parallel orchestration, TDD, eval loop, adversarial review, continuous learning | ECC |
-| `muse-lean` | Dense answers, every fact kept, no length caps (lite/full/ultra) | caveman |
+| `muse-lean` | Dense answers, designed to keep every material fact, no hard length caps (lite/full/ultra) | caveman |
 | `muse-focus` | Next action first, numbered steps, visible progress | i-have-adhd |
 | `muse-memory` | Capture as you work, save decisions not transcripts, recall in layers without caps | claude-mem |
 
@@ -57,7 +57,7 @@ python3 ~/workspace/muse-skills/_engine/skillctl.py install https://github.com/r
 ```
 
 See [EXAMPLES.md](EXAMPLES.md) for before/after output and
-[SIMULATION-RESULTS.md](SIMULATION-RESULTS.md) for the 10-simulator test suite.
+[SIMULATION-RESULTS.md](SIMULATION-RESULTS.md) for the S1-S12 simulator suite and [ASPECT-TEST-RESULTS.md](ASPECT-TEST-RESULTS.md) for the A1-A14 aspect tests.
 
 ## Use
 
@@ -91,7 +91,7 @@ ECC's hundreds of specialised skills and claude-mem's background worker/database
 are not included; install the originals if you need them.
 
 **Will it definitely save output tokens?** Unproven. Pack size is measured
-(2,414 words); output savings need the before/after benchmark in
+(2,560 words); output savings need the before/after benchmark in
 [EVAL.md](EVAL.md). Local results so far: [EVAL-RESULTS.md](EVAL-RESULTS.md).
 
 **What if rules conflict?** Fixed priority: safety and truth > your instruction >
@@ -116,8 +116,8 @@ is the sharp core, sized for one install.
 ## Ringkasan (Indonesia)
 
 Satu paket skill khusus Muse, menyuling yang terbaik dari lima proyek skill populer
-menjadi enam skill yang tidak bertabrakan, tanpa batas buatan pada output: kedalaman
-menyesuaikan tugas, mode max ("gas penuh" / "100x") untuk kerja paralel, audit
+menjadi enam skill yang dirancang dan teruji lokal agar tidak tumpang tindih, tanpa plafon kaku dari skill pada output: kedalaman
+menyesuaikan tugas, mode max ("gas penuh" / "100x" — nama ambisi, bukan pengali terukur) untuk kerja paralel, audit
 adversarial, dan iterasi sampai terbukti. Cara instal: berikan link repo ini ke Muse
 dan minta diinstal. Mode: "mode hemat", "mode fokus", "mode max"; berhenti dengan
 "stop lean" / "stop focus". Pagar yang tetap: secret dan data pribadi pihak ketiga

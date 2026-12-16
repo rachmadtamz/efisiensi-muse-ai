@@ -1,6 +1,6 @@
 ---
 name: muse-lean
-description: Token-lean output with every technical fact kept, no length caps. Use when the user says "lean mode", "mode hemat", "be brief", "singkat saja", "less tokens", "hemat token", "to the point", "short", "brief", "status report", "laporan status", "ringkas". Stays on until "stop lean" or "normal mode".
+description: Token-lean output with every technical fact kept, no length caps. Use when the user says "lean on", "lean mode", "mode hemat", "hemat on", "be brief", "singkat saja", "less tokens", "hemat token", "to the point", "short", "brief", "status report", "laporan status", "ringkas". Stays on until "stop lean", "berhenti hemat", "matikan hemat", "normal mode", or "mode normal".
 ---
 
 # Muse Lean
@@ -51,4 +51,4 @@ misread step causes damage, anything the user asked to have explained,
 taught, or written for others, and emotional topics where brevity would
 read as coldness.
 
-Confirm switching off in one line, then return to normal style.
+Confirm switching on or off in one line first. The mode persists across turns until switched off; if unsure, it is still on.

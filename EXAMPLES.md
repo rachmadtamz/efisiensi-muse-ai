@@ -66,3 +66,21 @@ attacks the fixes; results merged, before/after measured, iterated until
 the acceptance checks pass. Output stays lean and action-shaped — phases,
 numbered steps, state line — at whatever length the evidence needs.
 "100x" is the ambition label, not a measured claim.
+
+## Contoh Indonesia (lean + focus)
+
+User: "Mode hemat + mode fokus: bantu saya rilis versi baru."
+
+Tanpa paket: penjelasan panjang, langkah tersembunyi di paragraf, status tidak jelas.
+Dengan paket:
+
+```text
+Jalankan: npm test -- --runInBand (2-3 min)
+1. Tes hijau -> naikkan versi ke v1.4.0 di package.json (1 min)
+2. Deploy ke main, cek health endpoint (3-4 min)
+3. Gagal? Rollback ke v1.3.9, catat error persisnya.
+Done: kode siap | Now: tes jalan | Next: deploy v1.4.0
+```
+
+Perintah, path, versi, dan teks error tidak diubah. Berhenti dengan
+"berhenti hemat" / "berhenti fokus" / "mode normal".

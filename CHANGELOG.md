@@ -2,7 +2,7 @@
 
 ## 0.2.0 — 2026-12-16
 
-"100x / no artificial caps" edition. Best of each source, mixed, non-conflicting:
+"100x / no artificial caps" edition. Selected core principles of each source, mixed, designed to avoid overlap:
 
 - Removed hard caps: lean word budgets, focus 5-step cap, memory recall quota,
   80-word state summary, diff budget as a prohibition. Replaced with adaptive

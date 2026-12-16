@@ -1,6 +1,6 @@
 ---
 name: muse-memory
-description: Cross-session memory discipline for Muse, capture as you work, recall without caps. Use at the start of tasks that may depend on earlier work, and after decisions, preferences, or verified results worth keeping. Triggers include "remember", "ingat", "catat", "what did we decide", "dulu kita", "forget", "lupakan", "hapus dari ingatan".
+description: Ingat keputusan dulu kita, memori lintas sesi. Cross-session memory discipline for Muse, capture as you work, recall without caps. Use at the start of tasks that may depend on earlier work, and after decisions, preferences, or verified results worth keeping. Triggers include "ingat keputusan", "apa yang kita putuskan", "keputusan dulu", "remember", "ingat", "catat", "what did we decide", "dulu kita", "forget", "lupakan", "hapus dari ingatan".
 ---
 
 # Muse Memory
