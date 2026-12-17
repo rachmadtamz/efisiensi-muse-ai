@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.3.4 — 2026-12-17
+- Standard activation prompt added to README (EN + ID), CHEATSHEET, and
+  FAQ, from a real two-Muse install report: post-install offers varied
+  by agent (validator / modes / OFF in one, mode suggestion only in the
+  other) and nothing was activated when the user picked none. One
+  copy-paste prompt now fixes the order — validator first, then lean +
+  focus as a standing preference, skills listed, max reserved for
+  large/risky work, no other scripts without permission — plus an
+  identical combined prompt for installing both packs, mirrored in
+  coding-muse-ai. No skill behaviour changed.
+
 ## 0.3.3 — 2026-12-16
 - Word-efficiency fix from blind benchmark (efficiency 20 vs 25):
   dense-evidence format in muse-lean (short evidence lines, each fact

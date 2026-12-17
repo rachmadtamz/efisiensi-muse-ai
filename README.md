@@ -1,6 +1,6 @@
 # Efisiensi Muse AI
 
-![version](https://img.shields.io/badge/version-0.3.3-blue)
+![version](https://img.shields.io/badge/version-0.3.4-blue)
 ![skills](https://img.shields.io/badge/skills-6-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,7 +8,7 @@
 *Muse Essence — one install, six sharp skills, maximal output with no
 skill-imposed hard caps. "100x" names the ambition, not a measured multiplier.*
 
-Version 0.3.3 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.3.4 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
@@ -31,6 +31,28 @@ rules collide, evidence before "done".
 > Instal paket skill ini: https://github.com/rachmadtamz/efisiensi-muse-ai
 > Lalu verifikasi 6 skill aktif: muse-essence, muse-core,
 > muse-engineering, muse-lean, muse-focus, muse-memory.
+
+**After installing, say this (standard activation)** — installing only
+puts the skills in place; this prompt verifies them and turns the modes
+on, in that order:
+
+> Activate this pack: run its validator and report the result as it is.
+> Then turn on lean mode + focus mode and save them as my standing
+> preference. Verify all 6 skills are active and list them. Pick depth
+> automatically; use max only for large/risky work or when I say
+> "mode max" / "gas penuh". Do not run any other script without my
+> permission.
+
+**Installing both this pack and coding-muse-ai? Use this one instead:**
+
+> Activate both packs: run the efisiensi-muse-ai validator and the
+> coding-muse-ai validator + eval, and report the results as they are.
+> Then turn on lean mode + focus mode and save them as my standing
+> preference. Verify all 6 efisiensi skills and 9 coding skills are
+> active and list them. For coding, pick depth automatically: quick
+> for small tasks, standard/deep for larger ones, max only for
+> large/risky work or when I say "mode max" / "gas penuh". Do not run
+> any other script without my permission.
 
 Target platform: Meta's [Muse](https://muse.ai) personal agent.
 A Muse Code install path (`muse skills install . --scope user` from a
@@ -172,6 +194,27 @@ menyusutkan.
 > Instal paket skill ini: https://github.com/rachmadtamz/efisiensi-muse-ai
 > Lalu verifikasi 6 skill aktif: muse-essence, muse-core,
 > muse-engineering, muse-lean, muse-focus, muse-memory.
+
+**Setelah instalasi, katakan ini (aktivasi baku)** — instalasi hanya
+memasang skill; prompt ini memverifikasi lalu menyalakan mode, urut:
+
+> Aktifkan paket ini: jalankan validatornya dan laporkan hasilnya apa
+> adanya. Setelah itu nyalakan mode hemat + mode fokus dan simpan
+> sebagai preferensi tetap saya. Verifikasi 6 skill aktif, sebutkan
+> daftarnya. Pakai kedalaman otomatis; mode max hanya untuk tugas
+> besar/berisiko atau saat saya bilang "mode max" / "gas penuh".
+> Jangan jalankan script lain tanpa izin saya.
+
+**Instal paket ini dan coding-muse-ai sekaligus? Pakai yang ini:**
+
+> Aktifkan kedua paket: jalankan validator efisiensi-muse-ai serta
+> validator dan eval coding-muse-ai, laporkan hasilnya apa adanya.
+> Setelah itu nyalakan mode hemat + mode fokus dan simpan sebagai
+> preferensi tetap saya. Verifikasi 6 skill efisiensi dan 9 skill
+> coding aktif, sebutkan daftarnya. Untuk coding pakai kedalaman
+> otomatis: quick untuk tugas kecil, standard/deep untuk tugas besar,
+> mode max hanya untuk tugas besar/berisiko atau saat saya bilang
+> "mode max" / "gas penuh". Jangan jalankan script lain tanpa izin saya.
 
 **Mode kedalaman** menyesuaikan besar tugas: `quick` untuk yang sepele,
 `standard` bawaan, `deep` untuk yang kompleks/berisiko, dan `max`

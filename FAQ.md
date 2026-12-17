@@ -9,7 +9,10 @@ projects, with depth modes instead of caps.
 Send Muse the install prompt in [README.md](README.md) or
 [CHEATSHEET.md](CHEATSHEET.md). Muse inspects the repo, installs the six
 skills, and verifies they are active. No account, token, or payment needed;
-the repo is public.
+the repo is public. Then send the standard activation prompt from
+[README.md](README.md) ("After installing, say this"): it runs the
+validator first, then turns lean + focus on as a standing preference.
+Installed is not activated — without that prompt the modes stay off.
 
 ## Install failed or skills are not active. What now?
 1. Check the URL is exactly `https://github.com/rachmadtamz/efisiensi-muse-ai`.

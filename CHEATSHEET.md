@@ -12,6 +12,18 @@ One page. Every trigger and mode. English and Indonesian work.
 > Lalu verifikasi 6 skill aktif: muse-essence, muse-core,
 > muse-engineering, muse-lean, muse-focus, muse-memory.
 
+## Activate (copy, paste to Muse after installing)
+
+> Activate this pack: run its validator and report the result as it is.
+> Then turn on lean mode + focus mode and save them as my standing
+> preference. Verify all 6 skills are active and list them. Pick depth
+> automatically; use max only for large/risky work or when I say
+> "mode max" / "gas penuh". Do not run any other script without my
+> permission.
+
+Both packs installed? Use the combined activation prompt in
+[README.md](README.md) instead — same text in both repos.
+
 ## Depth modes — substance scales, never capped
 
 | Say | Mode | What happens |
