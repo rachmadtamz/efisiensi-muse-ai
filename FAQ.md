@@ -48,9 +48,12 @@ benchmark in [EVAL.md](EVAL.md) on real tasks. "100x" names the ambition
 and the max mode, not a measured multiplier.
 
 ## How do I update?
-Ask Muse to reinstall from the same URL; new versions replace the old
-skills. Check [CHANGELOG.md](CHANGELOG.md) for what changed. Your memory
-and project files are untouched by an update.
+Send Muse this prompt; it reinstalls from the same URL (new versions
+replace the old skills), runs the validator/eval, and reports the version
+before and after. Check [CHANGELOG.md](CHANGELOG.md) for what changed.
+Your memory and project files are untouched by an update.
+
+> Update this pack to the latest version from https://github.com/rachmadtamz/efisiensi-muse-ai, run its validator/eval, and report the version before and after.
 
 ## How do I uninstall?
 Say "matikan essence" to switch it off, or ask Muse to remove the six
@@ -93,6 +96,12 @@ siklus coding. Instal salah satu atau keduanya.
 terukur; penghematan output butuh benchmark sebelum/sesudah di tugas nyata.
 "100x" nama ambisi dan mode max, bukan pengali terukur.
 
-**Update / uninstall?** Update: instal ulang dari URL yang sama. Uninstall:
+**Update bagaimana?** Kirim prompt ini ke Muse; Muse menginstal ulang
+dari URL yang sama, menjalankan validator/eval, dan melaporkan versi
+sebelum dan sesudah:
+
+> Perbarui paket ini ke versi terbaru dari https://github.com/rachmadtamz/efisiensi-muse-ai, jalankan validator/eval-nya, dan laporkan versi sebelum dan sesudah.
+
+**Uninstall?**
 "matikan essence", atau minta Muse menghapus enam skill `muse-*`.
 Tidak ada binary, hook, daemon, telemetri, atau akun yang ikut terinstal.

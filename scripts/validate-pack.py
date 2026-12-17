@@ -20,6 +20,7 @@ REQUIRED_FILES = [
     "CHEATSHEET.md", "WALKTHROUGH.md", "FAQ.md", "SECURITY.md",
     "CODE_OF_CONDUCT.md", "SOURCE-COVERAGE.md", "USER-AUDIT.md",
     "EXAMPLES.md", "EVAL.md", "CLAUDE-AUDIT-REVIEW.md", "GAP-HUNT.md", "docs/README.md",
+    "assets/banner.svg", "RELEASE-v0.3.5.md",
     "scripts/validate-pack.py",
     ".github/workflows/validate.yml",
     ".github/dependabot.yml",

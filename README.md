@@ -1,6 +1,8 @@
 # Efisiensi Muse AI
 
-![version](https://img.shields.io/badge/version-0.3.4-blue)
+![Efisiensi Muse AI banner](assets/banner.svg)
+
+![version](https://img.shields.io/badge/version-0.3.5-blue)
 ![skills](https://img.shields.io/badge/skills-6-green)
 ![license](https://img.shields.io/badge/license-MIT-lightgrey)
 ![for Muse](https://img.shields.io/badge/for-muse.ai-purple)
@@ -8,7 +10,7 @@
 *Muse Essence — one install, six sharp skills, maximal output with no
 skill-imposed hard caps. "100x" names the ambition, not a measured multiplier.*
 
-Version 0.3.4 — see [CHANGELOG.md](CHANGELOG.md).
+Version 0.3.5 — see [CHANGELOG.md](CHANGELOG.md).
 
 ## 60 seconds
 
@@ -43,7 +45,7 @@ on, in that order:
 > "mode max" / "gas penuh". Do not run any other script without my
 > permission.
 
-**Installing both this pack and coding-muse-ai? Use this one instead:**
+**Subset only (2 of the 4 packs) — installing just this pack and coding-muse-ai?**
 
 > Activate both packs: run the efisiensi-muse-ai validator and the
 > coding-muse-ai validator + eval, and report the results as they are.
@@ -73,6 +75,25 @@ all six skills together are 3,875 words (validator count) — far smaller as ins
 than installing the full source collections (measured — see
 [EVAL-RESULTS.md](EVAL-RESULTS.md)). Depth scales to the task: small task,
 small answer; big task, as deep as the result deserves.
+
+## The four-pack family
+
+One family, no overlap: pick by need, or install all four (33 skills).
+
+| You need | Pack |
+|---|---|
+| Output style, focus, memory | [efisiensi-muse-ai](https://github.com/rachmadtamz/efisiensi-muse-ai) (this pack, 6 skills) |
+| Building software | [coding-muse-ai](https://github.com/rachmadtamz/coding-muse-ai) (9 skills) |
+| Any kind of video | [video-muse-ai](https://github.com/rachmadtamz/video-muse-ai) (9 skills) |
+| Bug hunting / bug bounty | [bug-hunter-muse-ai](https://github.com/rachmadtamz/bug-hunter-muse-ai) (9 skills) |
+
+**Install + activate all four — copy this to Muse:**
+
+> Install and activate all four Muse skill packs: https://github.com/rachmadtamz/efisiensi-muse-ai https://github.com/rachmadtamz/coding-muse-ai https://github.com/rachmadtamz/video-muse-ai https://github.com/rachmadtamz/bug-hunter-muse-ai Run each pack's validator and eval where provided and report the results as they are. Turn on lean mode + focus mode and save them as my standing preference. Verify all 33 skills are active (6 efisiensi + 9 coding + 9 video + 9 hunter) and list them. Pick depth automatically; max only for large or high-value work or when I say "mode max" / "gas penuh". For bug hunting, always start from the scope gate. Do not offer choices and do not run any other script without my permission. Report each pack's version, validator/eval results, and the full skill list.
+
+**Update this pack — copy this to Muse:**
+
+> Update this pack to the latest version from https://github.com/rachmadtamz/efisiensi-muse-ai, run its validator/eval, and report the version before and after.
 
 ## The six skills
 
@@ -145,6 +166,7 @@ neither duplicates the other.
 ## Included files
 
 - `skills/` — the six skills above.
+- `assets/banner.svg` — text banner shown at the top of this README.
 - `scripts/validate-pack.py` — validates skill set, frontmatter, internal
   links, placeholders, version consistency, and hard-cap/secret guardrails.
   Run: `python3 scripts/validate-pack.py`
@@ -156,6 +178,7 @@ neither duplicates the other.
 - [EVAL.md](EVAL.md) — evaluation plan; [EVAL-RESULTS.md](EVAL-RESULTS.md),
   [SIMULATION-RESULTS.md](SIMULATION-RESULTS.md),
   [ASPECT-TEST-RESULTS.md](ASPECT-TEST-RESULTS.md) — measured local results (v0.2.0 baseline; see GAP-HUNT.md).
+- [RELEASE-v0.3.5.md](RELEASE-v0.3.5.md) — paste-ready release notes for v0.3.5.
 - [RELEASE-v0.3.0.md](RELEASE-v0.3.0.md) — paste-ready release notes,
   repository description, topics, and CI workflow for the owner.
 - [SECURITY.md](SECURITY.md) · [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md) ·
@@ -205,7 +228,7 @@ memasang skill; prompt ini memverifikasi lalu menyalakan mode, urut:
 > besar/berisiko atau saat saya bilang "mode max" / "gas penuh".
 > Jangan jalankan script lain tanpa izin saya.
 
-**Instal paket ini dan coding-muse-ai sekaligus? Pakai yang ini:**
+**Subset saja (2 dari 4 paket) — instal paket ini dan coding-muse-ai saja?**
 
 > Aktifkan kedua paket: jalankan validator efisiensi-muse-ai serta
 > validator dan eval coding-muse-ai, laporkan hasilnya apa adanya.
@@ -215,6 +238,24 @@ memasang skill; prompt ini memverifikasi lalu menyalakan mode, urut:
 > otomatis: quick untuk tugas kecil, standard/deep untuk tugas besar,
 > mode max hanya untuk tugas besar/berisiko atau saat saya bilang
 > "mode max" / "gas penuh". Jangan jalankan script lain tanpa izin saya.
+
+**Keluarga empat paket** — satu keluarga tanpa tumpang tindih; pilih sesuai
+kebutuhan, atau instal keempatnya (33 skill):
+
+| Butuh apa | Paket mana |
+|---|---|
+| Gaya output, fokus, memory | [efisiensi-muse-ai](https://github.com/rachmadtamz/efisiensi-muse-ai) (paket ini, 6 skill) |
+| Bangun software | [coding-muse-ai](https://github.com/rachmadtamz/coding-muse-ai) (9 skill) |
+| Semua jenis video | [video-muse-ai](https://github.com/rachmadtamz/video-muse-ai) (9 skill) |
+| Berburu bug / bug bounty | [bug-hunter-muse-ai](https://github.com/rachmadtamz/bug-hunter-muse-ai) (9 skill) |
+
+**Instal + aktifkan keempatnya — kirim ke Muse:**
+
+> Instal dan aktifkan keempat paket skill Muse: https://github.com/rachmadtamz/efisiensi-muse-ai https://github.com/rachmadtamz/coding-muse-ai https://github.com/rachmadtamz/video-muse-ai https://github.com/rachmadtamz/bug-hunter-muse-ai Jalankan validator dan eval tiap paket bila tersedia, laporkan hasilnya apa adanya. Nyalakan mode hemat + mode fokus dan simpan sebagai preferensi tetap saya. Verifikasi 33 skill aktif (6 efisiensi + 9 coding + 9 video + 9 hunter) dan sebutkan daftarnya. Pakai kedalaman otomatis; mode max hanya untuk tugas besar/bernilai tinggi atau saat saya bilang "mode max" / "gas penuh". Untuk berburu bug, selalu mulai dari gerbang scope. Jangan beri pilihan dan jangan jalankan script lain tanpa izin saya. Laporkan versi tiap paket, hasil validator/eval, dan daftar lengkap skill.
+
+**Perbarui paket ini — kirim ke Muse:**
+
+> Perbarui paket ini ke versi terbaru dari https://github.com/rachmadtamz/efisiensi-muse-ai, jalankan validator/eval-nya, dan laporkan versi sebelum dan sesudah.
 
 **Mode kedalaman** menyesuaikan besar tugas: `quick` untuk yang sepele,
 `standard` bawaan, `deep` untuk yang kompleks/berisiko, dan `max`

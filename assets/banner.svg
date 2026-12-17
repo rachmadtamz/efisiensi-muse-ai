@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Efisiensi Muse AI - 6 skills - lean, focus, max">
+  <title>Efisiensi Muse AI</title>
+  <rect width="1200" height="320" rx="24" fill="#111827"/>
+  <rect x="0" y="0" width="14" height="320" fill="#7c3aed"/>
+  <text x="64" y="96" font-family="Arial, Helvetica, sans-serif" font-size="56" font-weight="700" fill="#ffffff">Efisiensi Muse AI</text>
+  <text x="64" y="144" font-family="Arial, Helvetica, sans-serif" font-size="28" fill="#c4b5fd">Muse Essence - 6 skills, one owner per function</text>
+  <text x="64" y="204" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#e5e7eb">muse-essence  muse-core  muse-engineering</text>
+  <text x="64" y="242" font-family="Arial, Helvetica, sans-serif" font-size="24" fill="#e5e7eb">muse-lean  muse-focus  muse-memory</text>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700">
+    <rect x="760" y="196" width="118" height="44" rx="22" fill="#065f46"/><text x="788" y="225" fill="#ffffff">hemat</text>
+    <rect x="892" y="196" width="112" height="44" rx="22" fill="#1d4ed8"/><text x="920" y="225" fill="#ffffff">fokus</text>
+    <rect x="1018" y="196" width="96" height="44" rx="22" fill="#7c3aed"/><text x="1048" y="225" fill="#ffffff">max</text>
+  </g>
+  <text x="64" y="292" font-family="Arial, Helvetica, sans-serif" font-size="20" fill="#9ca3af">Think first - answer lean - stay focused - remember</text>
+</svg>

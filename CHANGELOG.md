@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.5 — 2026-12-17
+- Four-pack family section in README (EN + ID): need-to-pack table for
+  efisiensi / coding / video / bug-hunter, identical install+activate
+  prompt for all four packs (33 skills), old two-pack prompt relabelled
+  as a subset. Update prompt added to README and FAQ (EN + ID).
+  Text banner `assets/banner.svg` shown at the top of the README and
+  registered in the validator inventory, together with
+  RELEASE-v0.3.5.md. No skill behaviour or triggers changed.
+
 ## 0.3.4 — 2026-12-17
 - Standard activation prompt added to README (EN + ID), CHEATSHEET, and
   FAQ, from a real two-Muse install report: post-install offers varied
